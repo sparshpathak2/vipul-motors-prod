@@ -1,0 +1,10 @@
+import axios from "axios";
+
+// const baseURL = process.env.NEXT_PUBLIC_API_BASE_URL;
+const baseURL = "https://vipulmotors.com/api";
+// const baseURL = "https://api.vipulmotors.com/api";
+
+export const getBanners = async () => {
+  const response = await axios.get(`${baseURL}/media/banners`);
+  return response.data;
+};
