@@ -1,7 +1,8 @@
 'use client'
 
 import FAQs from "@/components/FAQs";
-import HeroCarousel from "@/components/HeroCarousel";
+// import HeroCarousel from "@/components/HeroCarousel";
+import HeroCarousel from "@/components/HeroCarousel2";
 import Testimonials from "@/components/Testimonials";
 // import LocationPopup from "@/components/LocationPopup";
 import { Button } from "@/components/ui/button";
