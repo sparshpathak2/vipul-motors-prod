@@ -21,20 +21,22 @@ export default function HeroCarousel() {
   // Define your banners here - update these paths based on your actual image files
   const banners: Banner[] = [
     // Desktop banners (aspect ratio: 1366/523)
-    { id: "1", image: "/cd-1.jpg", screen: "desktop", order: 1, alt: "Banner 1" },
-    { id: "2", image: "/cd-2.jpg", screen: "desktop", order: 2, alt: "Banner 2" },
-    { id: "3", image: "/cd-3.jpg", screen: "desktop", order: 3, alt: "Banner 3" },
-    { id: "3", image: "/cd-4.jpg", screen: "desktop", order: 4, alt: "Banner 4" },
-    { id: "3", image: "/cd-5.jpg", screen: "desktop", order: 5, alt: "Banner 5" },
-    { id: "3", image: "/cd-6.jpg", screen: "desktop", order: 6, alt: "Banner 6" },
+    { id: "1", image: "/cd-7.jpg", screen: "desktop", order: 1, alt: "Banner 7" },
+    { id: "2", image: "/cd-1.jpg", screen: "desktop", order: 2, alt: "Banner 1" },
+    { id: "3", image: "/cd-2.jpg", screen: "desktop", order: 3, alt: "Banner 2" },
+    { id: "4", image: "/cd-3.jpg", screen: "desktop", order: 4, alt: "Banner 3" },
+    { id: "5", image: "/cd-4.jpg", screen: "desktop", order: 5, alt: "Banner 4" },
+    { id: "6", image: "/cd-5.jpg", screen: "desktop", order: 6, alt: "Banner 5" },
+    { id: "7", image: "/cd-6.jpg", screen: "desktop", order: 7, alt: "Banner 6" },
     
     // Mobile banners (aspect ratio: 360/283)
-    { id: "4", image: "/cm-1.jpg", screen: "mobile", order: 1, alt: "Mobile Banner 1" },
-    { id: "5", image: "/cm-2.jpg", screen: "mobile", order: 2, alt: "Mobile Banner 2" },
-    { id: "6", image: "/cm-3.jpg", screen: "mobile", order: 3, alt: "Mobile Banner 3" },
-    { id: "6", image: "/cm-4.jpg", screen: "mobile", order: 4, alt: "Mobile Banner 4" },
-    { id: "6", image: "/cm-5.jpg", screen: "mobile", order: 5, alt: "Mobile Banner 5" },
-    { id: "6", image: "/cm-6.jpg", screen: "mobile", order: 6, alt: "Mobile Banner 6" },
+    { id: "1", image: "/cm-7.jpg", screen: "mobile", order: 1, alt: "Mobile Banner 7" },
+    { id: "2", image: "/cm-1.jpg", screen: "mobile", order: 2, alt: "Mobile Banner 1" },
+    { id: "3", image: "/cm-2.jpg", screen: "mobile", order: 3, alt: "Mobile Banner 2" },
+    { id: "4", image: "/cm-3.jpg", screen: "mobile", order: 4, alt: "Mobile Banner 3" },
+    { id: "5", image: "/cm-4.jpg", screen: "mobile", order: 5, alt: "Mobile Banner 4" },
+    { id: "6", image: "/cm-5.jpg", screen: "mobile", order: 6, alt: "Mobile Banner 5" },
+    { id: "7", image: "/cm-6.jpg", screen: "mobile", order: 7, alt: "Mobile Banner 6" },
   ];
 
   useEffect(() => {
